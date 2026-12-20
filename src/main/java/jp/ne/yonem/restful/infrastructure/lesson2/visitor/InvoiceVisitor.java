@@ -4,5 +4,5 @@ package jp.ne.yonem.restful.infrastructure.lesson2.visitor;
 public interface InvoiceVisitor<T> {
   T visit(ItemizedLine line);
 
-  //  T visit(ShippingLine line);
+  T visit(ShippingLine line);
 }
